@@ -1,2 +1,2 @@
-# aplikasi-login-instagram
-tampilan halaman depan instagram
+# aplikasi-login-tiktok
+tampilan halaman depan tiktok
